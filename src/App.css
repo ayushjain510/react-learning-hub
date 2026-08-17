@@ -1,0 +1,71 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #ffffff;
+  color: #172033;
+}
+
+/* Welcome */
+
+.welcome-section {
+  background: linear-gradient(135deg, #eef5ff, #f8fbff);
+  padding: 45px 20px;
+}
+
+.welcome-section h1 {
+  margin-bottom: 10px;
+}
+
+.welcome-section .lead {
+  max-width: 700px;
+}
+
+/* Learners */
+
+.learners-section {
+  padding: 45px 0;
+}
+
+.section-heading {
+  margin-bottom: 25px;
+}
+
+.learner-card {
+  min-height: 290px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.learner-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1) !important;
+}
+
+.learner-avatar {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: #0d6efd;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+/* Topics */
+
+.topics-section {
+  padding: 45px 0;
+  background: #f8f9fa;
+}
+
+/* Footer */
+
+footer {
+  margin-top: 0;
+}
