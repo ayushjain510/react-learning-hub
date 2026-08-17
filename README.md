@@ -1,16 +1,43 @@
-# React + Vite
+# React Learning Hub
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React-based learning application built as part of the Full Stack Development Lab.
 
-Currently, two official plugins are available:
+The project demonstrates fundamental React concepts using reusable components, props, conditional rendering, dynamic lists, React Fragments, and Bootstrap.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- Reusable React components
+- Props-based learner cards
+- Conditional rendering
+- Active and inactive learner states
+- Empty-state handling
+- Dynamic rendering using `.map()`
+- Unique keys for rendered elements
+- React Fragments
+- Dynamic React topic list
+- Responsive Bootstrap layout
+- Navigation between sections
+- Footer with current year
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the ESLint configuration
+- React
+- Vite
+- JavaScript
+- Bootstrap
+- CSS
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Project Structure
+
+```text
+src/
+├── components/
+│   ├── Footer.jsx
+│   ├── LearnerCard.jsx
+│   ├── Navbar.jsx
+│   ├── TopicList.jsx
+│   └── WelcomeHeader.jsx
+├── App.jsx
+├── App.css
+├── index.css
+└── main.jsx
